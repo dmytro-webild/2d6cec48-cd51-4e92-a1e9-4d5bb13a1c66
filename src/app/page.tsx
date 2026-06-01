@@ -37,6 +37,7 @@ export default function LandingPage() {
         {
           name: "About",          id: "#about"},
         {
+        
           name: "Features",          id: "#features"},
         {
           name: "Metrics",          id: "#metrics"},
@@ -52,6 +53,8 @@ export default function LandingPage() {
       brandName="CryptoWave"
       button={{
         text: "Launch App",        href: "#"}}
+      logoSrc="https://assets.aceternity.com/aceternity.webp"
+      logoAlt="CryptoWave Brand Logo"
     />
   </div>
 
